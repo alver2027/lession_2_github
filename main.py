@@ -1,1 +1,3 @@
-<code class="language-python" style="white-space:pre-wrap;word-break:break-all">print("Hello world")</code>
+print("Hello world")
+from datetime import datetime
+print(f"Скрипт успешно выполнен: {datetime.now().strftime('%d.%m.%Y %H:%M')}")
